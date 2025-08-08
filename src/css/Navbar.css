@@ -1,0 +1,66 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Navbar {
+    display: inline-flex;
+    width: 100%;
+    height: 75px;
+    background: linear-gradient(90deg, #00c6fb 0%, #005bea 100%);
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.Search {
+    margin-left: 20px;
+    width: 180px;
+    height: 36px;
+    border: none;
+    border-radius: 18px;
+    padding: 0 16px;
+    background-color: #f0f8ff;
+    font-size: 1rem;
+
+}
+
+.Search:focus {
+    outline: none;
+    box-shadow: 0 2px 8px #00c6fb55;
+}
+
+.Navbar h2 {
+    flex: 1;
+    text-align: center;
+    color: #fff;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.Navbar div > svg {
+    color: #fff;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.Navbar div > svg:hover {
+    color: #ffd700;
+    transform: scale(1.15);
+    cursor: pointer;
+}
+.Navbar a {
+  color: white;
+  text-decoration: none;
+}
+.Navbar a:hover {
+  color: white;
+  transform: scale(1.15);
+  text-decoration: none;
+}

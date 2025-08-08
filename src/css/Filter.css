@@ -1,0 +1,33 @@
+.Filter {
+    position: fixed;
+    top: 75px;          
+    left: 0;
+    width: 15%;
+    height: calc(100% - 75px);
+    background: linear-gradient(100deg, #0dcbff 0%, #6ca4ff 100%);
+    padding: 20px;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+.Filter-item {
+    margin-bottom: 15px;
+}
+.Chech-box {
+    accent-color: #005bea;     
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    margin-left: 20px;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+    
+}
+.Label-filter {
+    font-size: 20px;
+    cursor: pointer;
+}
+
